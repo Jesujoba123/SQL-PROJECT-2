@@ -1,0 +1,63 @@
+CREATE TABLE EmployeeDemographic (
+EmployeeID int,
+FirstName varchar(50),
+LastName varchar(50),
+Age int,
+Gender varchar(50),
+);
+
+SELECT *
+FROM EmployeeDemographic
+
+INSERT INTO EmployeeDemographic VALUES
+(1001, 'John', 'Harpert', 30, 'Male'),
+(1002, 'Sarah', 'Connor', 28, 'Female'),
+(1003, 'Michael', 'Scott', 45, 'Male'),
+(1004, 'Pam', 'Beesly', 30, 'Female'),
+(1005, 'Jim', 'Halpert', 32, 'Male'),
+(1006, 'Dwight', 'Schrute', 38, 'Male'),
+(1007, 'Angela', 'Martin', 35, 'Female'),
+(1008, 'Kevin', 'Malone', 40, 'Male'),
+(1009, 'Kelly', 'Kapoor', 27, 'Female'),
+(1010, 'Stanley', 'Hudson', 50, 'Male')
+
+SELECT TOP 3
+FROM EmployeeDemographic
+
+SELECT TOP 3 'FirstName', 'LastName'
+FROM EmployeeDemographic;
+
+CREATE TABLE TaxTable (
+    EmployeeID INT,
+    FirstName VARCHAR(50),
+    LastName VARCHAR(50),
+    Age INT,
+    Gender VARCHAR(10)
+);
+
+INSERT INTO TaxTable VALUES
+(1001, 'David', 'Miller', 34, 'Male'),
+(1002, 'Emily', 'Watson', 29, 'Female'),
+(1003, 'Robert', 'Johnson', 41, 'Male'),
+(1004, 'Linda', 'Brown', 36, 'Female'),
+(1005, 'James', 'Anderson', 31, 'Male'),
+(1006, 'Sophia', 'Clark', 26, 'Female'),
+(1007, 'Daniel', 'Lewis', 44, 'Male'),
+(1008, 'Olivia', 'Harris', 39, 'Female'),
+(1009, 'Matthew', 'Walker', 33, 'Male'),
+(1010, 'Grace', 'Turner', 28, 'Female');
+
+SELECT *
+FROM TaxTable
+
+SELECT * 
+FROM EmployeeDemographics.dbo.EmployeeDemographic
+UNION 
+SELECT *
+FROM EmployeeDemographics.dbo.TaxTable
+
+SELECT * 
+FROM EmployeeDemographics.dbo.EmployeeDemographic
+UNION ALL
+SELECT *
+FROM EmployeeDemographics.dbo.TaxTable
